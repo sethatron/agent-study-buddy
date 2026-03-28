@@ -1,0 +1,25 @@
+version: "1.0.0"
+name: "Example Project"
+slug: "example-project"
+description: "An example seed file for generating a study knowledge base"
+type: project
+
+sources:
+  - type: github
+    url: "https://github.com/example/project"
+    branch: main
+  - type: docs
+    url: "https://docs.example.com/guide"
+
+goals:
+  - "Understand the full architecture"
+  - "Learn the deployment pipeline"
+
+tags: [example, demo]
+
+options:
+  min_topics: 20
+  max_topics: 80
+  difficulty_range: [1, 5]
+  include_testing: true
+  include_deployment: true

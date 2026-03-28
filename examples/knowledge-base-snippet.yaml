@@ -1,0 +1,124 @@
+metadata:
+  version: "1.0.0"
+  created: "2026-03-19"
+  description: >
+    Example knowledge base snippet demonstrating the schema structure.
+  difficulty_scale:
+    1: "Foundational — core concept everyone should know"
+    2: "Beginner — requires basic context"
+    3: "Intermediate — working professional knowledge"
+    4: "Advanced — deep internals and edge cases"
+    5: "Expert — protocol specs, wire formats, source-level understanding"
+  status_values:
+    not_started: "No engagement with this topic yet"
+    exposed: "Has encountered the concept but cannot explain independently"
+    conceptual: "Can explain the concept; understands the what and why"
+    applied: "Can use in guided practice; understands the how"
+    proficient: "Can apply independently, troubleshoot, explain tradeoffs"
+    mastered: "Can teach it, debug edge cases, and connect across domains"
+  level_up_evidence_schema:
+    from_level: "Level before promotion"
+    to_level: "Level after promotion"
+    timestamp: "ISO 8601 datetime"
+    method: "learn | quiz | scenario | project | mastery_challenge"
+    summary: "1-2 sentence description of demonstrated competence"
+
+networking:
+  description: "Core networking concepts"
+
+  fundamentals:
+    - name: "TCP/IP Stack"
+      description: "The four-layer network model underlying all internet communication"
+      difficulty: 1
+      priority: critical
+      prerequisites: []
+      related: ["DNS Resolution", "HTTP Protocol"]
+      tags: [networking, fundamentals]
+      source_context: null
+
+    - name: "DNS Resolution"
+      description: "Translating human-readable domain names to IP addresses via hierarchical name servers"
+      difficulty: 2
+      priority: high
+      prerequisites: ["TCP/IP Stack"]
+      related: ["HTTP Protocol", "Load Balancing"]
+      tags: [networking, dns]
+      source_context: null
+
+    - name: "HTTP Protocol"
+      description: "Application-layer protocol for hypermedia data transfer using request-response semantics"
+      difficulty: 2
+      priority: high
+      prerequisites: ["TCP/IP Stack"]
+      related: ["DNS Resolution", "TLS Encryption"]
+      tags: [networking, web]
+      source_context: null
+
+  transport:
+    - name: "TLS Encryption"
+      description: "Transport Layer Security providing encrypted communication between client and server via certificate-based authentication"
+      difficulty: 3
+      priority: high
+      prerequisites: ["TCP/IP Stack"]
+      related: ["HTTP Protocol", "Certificate Management"]
+      tags: [security, networking]
+      source_context: null
+
+    - name: "Load Balancing"
+      description: "Distributing network traffic across multiple servers to ensure availability and performance"
+      difficulty: 3
+      priority: medium
+      prerequisites: ["TCP/IP Stack", "DNS Resolution"]
+      related: ["HTTP Protocol"]
+      tags: [networking, infrastructure]
+      source_context: null
+
+security:
+  description: "Security and authentication concepts"
+
+  encryption:
+    - name: "Certificate Management"
+      description: "Lifecycle management of X.509 certificates including generation, renewal, and revocation"
+      difficulty: 3
+      priority: high
+      prerequisites: ["TLS Encryption"]
+      related: ["PKI Architecture"]
+      tags: [security, certificates]
+      source_context: null
+
+    - name: "PKI Architecture"
+      description: "Public Key Infrastructure establishing trust hierarchies through certificate authorities and chain validation"
+      difficulty: 4
+      priority: medium
+      prerequisites: ["Certificate Management", "TLS Encryption"]
+      related: ["OAuth 2.0"]
+      tags: [security, architecture]
+      source_context: null
+
+  authentication:
+    - name: "OAuth 2.0"
+      description: "Authorization framework enabling third-party access to resources without sharing credentials"
+      difficulty: 3
+      priority: high
+      prerequisites: ["HTTP Protocol"]
+      related: ["OpenID Connect", "JWT Tokens"]
+      tags: [security, identity]
+      source_context: null
+
+    - name: "OpenID Connect"
+      description: "Identity layer built on OAuth 2.0 providing standardized user authentication and claims"
+      difficulty: 4
+      priority: high
+      prerequisites: ["OAuth 2.0", "JWT Tokens"]
+      related: ["PKI Architecture"]
+      tags: [security, identity]
+      source_context: null
+
+    - name: "JWT Tokens"
+      description: "JSON Web Tokens providing compact, URL-safe claims representation with cryptographic integrity"
+      difficulty: 3
+      priority: high
+      prerequisites: ["HTTP Protocol"]
+      related: ["OAuth 2.0", "OpenID Connect"]
+      tags: [security, tokens]
+      source_context: null

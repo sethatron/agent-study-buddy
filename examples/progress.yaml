@@ -1,0 +1,23 @@
+version: "1.0.0"
+topics:
+  "TCP/IP Stack":
+    status: conceptual
+    level_up_evidence:
+      - from_level: not_started
+        to_level: exposed
+        timestamp: "2026-03-10T14:00:00Z"
+        method: learn
+        summary: "Completed LEARN session on the four-layer model; engaged with explanation of encapsulation"
+      - from_level: exposed
+        to_level: conceptual
+        timestamp: "2026-03-10T14:30:00Z"
+        method: quiz
+        summary: "Correctly explained why TCP uses a three-way handshake and how IP fragmentation works"
+  "DNS Resolution":
+    status: exposed
+    level_up_evidence:
+      - from_level: not_started
+        to_level: exposed
+        timestamp: "2026-03-11T10:00:00Z"
+        method: learn
+        summary: "Understood recursive vs iterative resolution and the role of root name servers"

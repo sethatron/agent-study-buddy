@@ -1,0 +1,8 @@
+name: "Example Project"
+description: "Architecture, patterns, and deployment of an example project"
+type: project
+created: "2026-03-19"
+goals:
+  - "Understand the full architecture"
+  - "Learn the deployment pipeline"
+tags: [example, demo]
